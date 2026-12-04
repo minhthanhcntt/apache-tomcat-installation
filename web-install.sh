@@ -14,9 +14,9 @@ useradd -r -s /bin/false -g tomcat -d $TOMCAT_DIR tomcat || true
 
 # 3. Download and extract Apache Tomcat
 mkdir -p $TOMCAT_DIR
-wget -q "https://apache.org{TOMCAT_VERSION}/bin/apache-tomcat-${TOMCAT_VERSION}.tar.gz" -O /tmp/tomcat.tar.gz
-tar -xzf /tmp/tomcat.tar.gz -C $TOMCAT_DIR --strip-components=1
-rm -f /tmp/tomcat.tar.gz
+wget -q "https://downloads.apache.org/tomcat/tomcat-9/v9.0.124/bin/apache-tomcat-9.0.124-deployer.tar.gz" -O /tmp/apache-tomcat-9.0.124-deployer.tar.gz
+tar -xzf /tmp/apache-tomcat-9.0.124-deployer.tar.gz -C $TOMCAT_DIR --strip-components=1
+rm -f /tmp/apache-tomcat-9.0.124-deployer.tar.gz
 
 # 4. Set directory permissions
 chown -R tomcat:tomcat $TOMCAT_DIR
