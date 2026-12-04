@@ -18,9 +18,9 @@ fi
 
 echo "3. Downloading and extracting Apache Tomcat ${TOMCAT_VERSION}..."
 cd /tmp
-wget -q "https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.62/apache-tomcat-10.1.62.tar.gz"
-tar -xzf "https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.62/apache-tomcat-10.1.62.tar.gz" -C ${INSTALL_DIR} --strip-components=1
-rm -f "apache-tomcat-10.1.62.tar.gz"
+wget -q "https://downloads.apache.org/tomcat/tomcat-10/v10.1.62/src/apache-tomcat-10.1.62-src.tar.gz"
+tar -xzf apache-tomcat-10.1.62-src.tar.gz -C ${INSTALL_DIR} --strip-components=1
+rm -f "apache-tomcat-10.1.62-src.tar.gz"
 
 echo "4. Setting directory permissions..."
 chown -R ${TOMCAT_USER}:${TOMCAT_USER} ${INSTALL_DIR}
