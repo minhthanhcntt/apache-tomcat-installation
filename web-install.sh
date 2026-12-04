@@ -3,7 +3,7 @@ set -e
 
 # --- Configuration Variables ---
 TOMCAT_MAJOR=10
-TOMCAT_VERSION="10.1.34"
+TOMCAT_VERSION="10.1.62"
 TOMCAT_USER="tomcat"
 INSTALL_DIR="/opt/tomcat"
 JAVA_PKG="java-17-openjdk-devel"
