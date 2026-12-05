@@ -2,7 +2,7 @@
 set -e
 
 # Variables
-TOMCAT_VERSION="10.1.34"
+TOMCAT_VERSION="10.1.62"
 TOMCAT_USER="tomcat"
 INSTALL_DIR="/opt/tomcat"
 
