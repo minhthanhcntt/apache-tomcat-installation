@@ -18,6 +18,7 @@ dnf install -y java-17-openjdk-headless wget tar
 if ! id -u "$TOMCAT_USER" >/dev/null 2>&1; then
     useradd -r -m -U -d "$INSTALL_DIR" -s /bin/false "$TOMCAT_USER"
 fi
+
 # 3. Download and extract Apache Tomcat
 cd /tmp
 wget "https://dlcdn.apache.org/tomcat/tomcat-${TOMCAT_MAJOR}/v${TOMCAT_VERSION}/bin/apache-tomcat-${TOMCAT_VERSION}.tar.gz"
