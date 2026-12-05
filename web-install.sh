@@ -7,7 +7,8 @@ TOMCAT_VERSION=10.1.62
 TOMCAT_USER=tomcat
 INSTALL_DIR=/opt/tomcat
 
-export TOMCAT_MAJOR TOMCAT_VERSION
+export TOMCAT_MAJOR=10
+export TOMCAT_VERSION=10.1.62
 
 # 1. Update system and install OpenJDK 17 & utilities
 dnf update -y
